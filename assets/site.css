@@ -104,6 +104,10 @@ h1 {
   background: var(--surface);
 }
 
+.app + .app {
+  margin-top: 16px;
+}
+
 .app img {
   flex: none;
   border-radius: 22%;
